@@ -2,7 +2,7 @@
 
 ### В данном репозитории представлен Pet-проект "Погода"
 
-Технологии: HTML5, Tailwind CSS, TypeScript, Vue, Vite, публичное API (https://api.openweathermap.org/data/2.5/weather)
+Технологии: HTML5, Tailwind CSS, JavaScript, Vue, Vite, публичное API (https://api.openweathermap.org/data/2.5/weather)
 
 Реализовано:
 1) Отбражение данных в выбранном городе с публичного API в виде карточки
